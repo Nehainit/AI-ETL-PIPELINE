@@ -1,0 +1,11 @@
+cust_id,full_name,email_address,phone_num,join_date,total_purchases,is_active
+1001,John Smith,john.smith@email.com,+1-555-123-4567,2023-01-15,1250.50,true
+1002,Jane Doe,jane.doe@email.com,(555) 234-5678,2023-02-20,890.25,true
+1003,Bob Wilson,bob.wilson@email.com,555.345.6789,2023-03-10,2100.00,false
+1004,Alice Brown,alice.b@email.com,+15554567890,2023-04-05,450.75,true
+1005,Charlie Davis,charlie.d@email.com,555-567-8901,2023-05-12,3200.00,true
+1006,Eva Martinez,eva.m@email.com,(555)678-9012,2023-06-18,125.00,false
+1007,Frank Lee,frank.lee@email.com,+1 555 789 0123,2023-07-22,1800.50,true
+1008,Grace Kim,grace.kim@email.com,5558901234,2023-08-30,950.25,true
+1009,Henry Chen,henry.c@email.com,555-901-2345,2023-09-14,675.00,true
+1010,Iris Patel,iris.patel@email.com,+1-555-012-3456,2023-10-01,2500.75,true
